@@ -11,6 +11,9 @@
   "features": [
     {
       "name": "system.router"
+    },
+    {
+      "name": "system.prompt"
     }
   ],
   "config": {
@@ -22,9 +25,6 @@
     "pages": {
       "pages/index": {
         "component": "index"
-      },
-      "pages/detail": {
-        "component": "detail"
       }
     }
   }
